@@ -1,4 +1,4 @@
-# Search Engine Optimized Blog Engine **SEO BLOG**
+# Search Engine Optimized Blog Engine _(SEO BLOG)_
 
 ## Overview
 This application should allow to create high search engine optimized blog.
