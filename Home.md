@@ -10,4 +10,3 @@ This application should allow to create high search engine optimized blog.
 4. Working copy / Publications / Versions history?
 5. Only required styles loading
 6. Only required js loading
-7. 
