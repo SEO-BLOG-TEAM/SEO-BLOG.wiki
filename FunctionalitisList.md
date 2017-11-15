@@ -28,4 +28,14 @@
 3. Gzip compression #1
 4. Keep-alive attribute #1
 5. CDN #4
-6. 
+6. Optimized images
+7. Google Analitics
+8. Google webmaster tools
+9. Google Tag Manager
+10. Robota.txt
+11. H1,H2,H3,H4,strong,
+12. Friendly urls
+13. Image Alts
+14. No inline CSS
+15. Data URIs for First adresem image
+16. 
