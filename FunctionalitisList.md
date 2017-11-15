@@ -37,5 +37,12 @@
 12. Friendly urls
 13. Image Alts
 14. No inline CSS
-15. Data URIs for First adresem image
-16. 
+15. Data URIs for top page images (logo especially)
+16. Serwer Cache
+17. Expires headers (browara cache)
+18. Js/CSS minification
+19. Url canocalization www to non www
+20. Https
+21. No server signature
+22. Email protection
+23. 
