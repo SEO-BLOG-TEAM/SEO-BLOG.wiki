@@ -14,4 +14,7 @@
     8. Special blocks: 
         1. Codeblock (c#, js, Html) #3
         2. draw.io viewer #4
-
+#Search angina
+1. Accelerated Mobile Pages (AMP)
+2. Struktura data:
+    1. 
