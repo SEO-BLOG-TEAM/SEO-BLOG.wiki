@@ -15,7 +15,7 @@
         1. Codeblock (c#, js, Html) #3
         2. draw.io viewer #4
 
-#Search angina
+# Search angine
 1. Accelerated Mobile Pages (AMP) #1
 2. Structured data: #1
     1. Website
