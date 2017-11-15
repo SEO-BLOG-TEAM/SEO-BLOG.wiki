@@ -58,3 +58,4 @@ This application should allow to create high search engine optimized blog.
 20. Https
 21. No server signature
 22. Email protection
+23. Top page style inclouding to page code
