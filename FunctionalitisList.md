@@ -22,6 +22,9 @@
     2. Webpage
     3. Organization
     4. Article
+    5. Breadcrumbs
+    6. Site navigation elements
+    7. Site map
 3. Gzip compression #1
 4. Keep-alive attribute #1
 5. CDN #4
