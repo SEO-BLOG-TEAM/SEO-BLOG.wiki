@@ -4,7 +4,7 @@
 3. Social Media buttons (likes, twits,...)
 4. Desktop/Tablet/Mobile view
 6. Content elements:
-    1. Logo
+  1. Logo
     2. Navigation Menu (Menus: top,main,left)
     3. Slider
     4. Headings
