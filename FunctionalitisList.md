@@ -11,7 +11,7 @@
     5. Paragraphs #1
     6. Images #1
     7. Videos #1
-    8. Special blocks: #3
-        1. Codeblock (c#, js, Html)
-        2. draw.io viewer
+    8. Special blocks: 
+        1. Codeblock (c#, js, Html) #3
+        2. draw.io viewer #4
 
