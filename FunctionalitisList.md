@@ -1,17 +1,17 @@
-#Client side
+# Client side
 1. Contact form #1
-2. Reviews and/or comments with external identify (google, facebook)
-3. Social Media buttons (likes, twits,...)
-4. Desktop/Tablet/Mobile view
+2. Reviews and/or comments with external identify (google, facebook) #2
+3. Social Media buttons (likes, twits,...) #2
+4. Desktop/Tablet/Mobile view #1
 6. Content elements:
-    1. Logo
-    2. Navigation Menu (Menus: top,main,left)
-    3. Slider
-    4. Headings
-    5. Paragraphs
-    6. Images
-    7. Videos
-    8. Special blocks:
+    1. Logo #1
+    2. Navigation Menu #1 (Menus: top,main,left)#3
+    3. Slider #1
+    4. Headings #1
+    5. Paragraphs #1
+    6. Images #1
+    7. Videos #1
+    8. Special blocks: #3
         1. Codeblock (c#, js, Html)
         2. draw.io viewer
 
