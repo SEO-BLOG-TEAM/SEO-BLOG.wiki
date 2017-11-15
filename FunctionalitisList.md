@@ -11,10 +11,18 @@
     5. Paragraphs #1
     6. Images #1
     7. Videos #1
-    8. Special blocks: 
+    8. Special blocks:
         1. Codeblock (c#, js, Html) #3
         2. draw.io viewer #4
+
 #Search angina
-1. Accelerated Mobile Pages (AMP)
-2. Struktura data:
-    1. 
+1. Accelerated Mobile Pages (AMP) #1
+2. Structured data: #1
+    1. Website
+    2. Webpage
+    3. Organization
+    4. Article
+3. Gzip compression #1
+4. Keep-alive attribute #1
+5. CDN #4
+6. 
