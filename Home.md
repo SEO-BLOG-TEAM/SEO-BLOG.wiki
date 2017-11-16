@@ -63,15 +63,15 @@ This application should allow to create high search engine optimized blog.
 22. Email protection #2
 23. Top page style inclouding to page code #2
 24. Meta tags:
-    1. Hreflang
-    3. Description
-    4. Charset
-    5. Robots
+    1. Hreflang #1
+    3. Description #1
+    4. Charset #1
+    5. Robots #2
 25. Links:
-    1. Canonical
-    2. Pagination (prev, next)
-26. Title tag
-27. Site map
-28. RWD
-29. Only required styles loading
-30. Only required js loading
+    1. Canonical #2
+    2. Pagination (prev, next) #2
+26. Title tag #1
+27. Site map #1
+28. RWD #1
+29. Only required styles loading #2
+30. Only required js loading #3
