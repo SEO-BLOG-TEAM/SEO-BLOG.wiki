@@ -12,7 +12,7 @@ This application should allow to create high search engine optimized blog.
 6. Only required js loading
 
 --(server) - means that this features is provided by server side only
---#1 - means priority for this feature for SEO
+--#1, #2, #3, ... - means priority of feature for SEO
 
 ### Client side
 1. Contact form #1
