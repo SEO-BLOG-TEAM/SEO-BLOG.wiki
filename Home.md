@@ -38,24 +38,24 @@ This application should allow to create high search engine optimized blog.
     5. Breadcrumbs
     6. Site navigation elements
     7. Site map
-3. Gzip compression #1
-4. Keep-alive attribute #1
-5. CDN #4
-6. Optimized images
-7. Google Analitics
-8. Google webmaster tools
-9. Google Tag Manager
-10. Robota.txt
-11. H1,H2,H3,H4,strong,
-12. Friendly urls
-13. Image Alts
-14. No inline CSS
-15. Data URIs for top page images (logo especially)
-16. Serwer Cache
-17. Expires headers (browara cache)
-18. Js/CSS minification
-19. Url canocalization www to non www
-20. Https
-21. No server signature
-22. Email protection
-23. Top page style inclouding to page code
+3. Gzip compression (server) #1
+4. Keep-alive attribute (server) #1
+5. CDN (server) #4
+6. Optimized images (server) #1
+7. Google Analitics (server) #1
+8. Google webmaster tools (server) #1
+9. Google Tag Manager (server) #2
+10. Robota.txt (server) #1
+11. H1,H2,H3,H4,strong, #1
+12. Friendly urls #1
+13. Image Alts #1
+14. No inline CSS #1
+15. Data URIs for top page images (logo especially) (server) #2
+16. Serwer Cache (server) #1
+17. Expires headers (browser cache) (server) #1
+18. Js/CSS minification (server) #1
+19. Url canocalization www to non www (server) #1
+20. Https (server) #1
+21. No server signature (server) #2
+22. Email protection #2
+23. Top page style inclouding to page code #2
