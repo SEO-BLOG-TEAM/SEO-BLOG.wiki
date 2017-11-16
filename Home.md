@@ -4,15 +4,8 @@
 This application should allow to create high search engine optimized blog.
 
 ## Features
-1. AMP support
-2. Structured Data support
-3. Reviews / Comments
-4. Working copy / Publications / Versions history?
-5. Only required styles loading
-6. Only required js loading
 
 --(server) - means that this features is provided by server side only
-
 --#1, #2, #3, ... - means priority of feature for SEO
 
 ### Client side
@@ -75,3 +68,7 @@ This application should allow to create high search engine optimized blog.
 28. RWD #1
 29. Only required styles loading #2
 30. Only required js loading #3
+
+### Admin Panel
+1. Working copy/copies / Publications #1
+2. Versions history? #2
