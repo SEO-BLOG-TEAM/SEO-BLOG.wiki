@@ -41,7 +41,6 @@ This application should allow to create high search engine optimized blog.
     4. Article
     5. Breadcrumbs
     6. Site navigation elements
-    7. Site map
 3. Gzip compression (server) #1
 4. Keep-alive attribute (server) #1
 5. CDN (server) #4
@@ -63,4 +62,14 @@ This application should allow to create high search engine optimized blog.
 21. No server signature (server) #2
 22. Email protection #2
 23. Top page style inclouding to page code #2
+24. Meta tags:
+    1. Hreflang
+    3. Description
+    4. Charset
+    5. Robots
+25. Links:
+    1. Canonical
+    2. Pagination (prev, next)
+26. Title tag
+27. Site map
 
