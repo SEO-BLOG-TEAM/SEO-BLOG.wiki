@@ -48,7 +48,7 @@ This application should allow to create high search engine optimized blog.
 7. Google Analitics (server) #1
 8. Google webmaster tools (server) #1
 9. Google Tag Manager (server) #2
-10. Robota.txt (server) #1
+10. Robots.txt (server) #1
 11. H1,H2,H3,H4,strong, #1
 12. Friendly urls #1
 13. Image Alts #1
