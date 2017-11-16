@@ -11,6 +11,9 @@ This application should allow to create high search engine optimized blog.
 5. Only required styles loading
 6. Only required js loading
 
+--(server) - means that this features is provided by server side only
+--#1 - means priority for this feature for SEO
+
 ### Client side
 1. Contact form #1
 2. Reviews and/or comments with external identify (google, facebook) #2
@@ -59,3 +62,4 @@ This application should allow to create high search engine optimized blog.
 21. No server signature (server) #2
 22. Email protection #2
 23. Top page style inclouding to page code #2
+
