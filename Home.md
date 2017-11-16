@@ -72,4 +72,5 @@ This application should allow to create high search engine optimized blog.
     2. Pagination (prev, next)
 26. Title tag
 27. Site map
+28. RWD
 
