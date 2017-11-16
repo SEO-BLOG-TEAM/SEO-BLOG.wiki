@@ -6,6 +6,7 @@ This application should allow to create high search engine optimized blog.
 ## Features
 
 --(server) - means that this features is provided by server side only
+
 --#1, #2, #3, ... - means priority of feature for SEO
 
 ### Client side
