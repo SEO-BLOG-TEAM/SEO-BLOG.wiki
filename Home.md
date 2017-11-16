@@ -73,4 +73,5 @@ This application should allow to create high search engine optimized blog.
 26. Title tag
 27. Site map
 28. RWD
-29. Only required CSS/JS provided for user
+29. Only required styles loading
+30. Only required js loading
