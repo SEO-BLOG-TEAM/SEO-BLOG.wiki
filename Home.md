@@ -61,7 +61,7 @@ This application should allow to create high search engine optimized blog.
     3. Description (server) #1
     4. Charset (server) #1
     5. Robots (server) #2
-    6. Social media meta tags:
+    6. Social media meta tags: #1
         1. Facebook
         2. Twitter
         3. Pinterest
